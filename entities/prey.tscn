@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dw6oynhh82bpk"]
+
+[ext_resource type="Script" uid="uid://rpkrjo0v56bo" path="res://entities/prey.gd" id="1_mmrhn"]
+
+[sub_resource type="Gradient" id="Gradient_t0dea"]
+colors = PackedColorArray(0, 1, 0, 1, 0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mmrhn"]
+gradient = SubResource("Gradient_t0dea")
+width = 16
+height = 16
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t0dea"]
+size = Vector2(16, 16)
+
+[node name="Prey" type="CharacterBody2D" unique_id=1338687940]
+script = ExtResource("1_mmrhn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=626333101]
+texture = SubResource("GradientTexture2D_mmrhn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=70917850]
+shape = SubResource("RectangleShape2D_t0dea")

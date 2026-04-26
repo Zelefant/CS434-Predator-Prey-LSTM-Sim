@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cg4duvlqu34x2"]
+
+[ext_resource type="Script" uid="uid://cjvcev6cv5jvr" path="res://entities/predator.gd" id="1_okm0f"]
+
+[sub_resource type="Gradient" id="Gradient_4w1d4"]
+colors = PackedColorArray(0.20392157, 0.20392157, 0.20392157, 1, 0.20511743, 0.20511743, 0.20511743, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_okm0f"]
+gradient = SubResource("Gradient_4w1d4")
+width = 24
+height = 24
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4w1d4"]
+size = Vector2(24, 24)
+
+[node name="Predator" type="CharacterBody2D" unique_id=1408875567]
+script = ExtResource("1_okm0f")
+speed = 180.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1283556453]
+texture = SubResource("GradientTexture2D_okm0f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1007121672]
+shape = SubResource("RectangleShape2D_4w1d4")

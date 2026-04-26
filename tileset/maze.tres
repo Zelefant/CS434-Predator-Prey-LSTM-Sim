@@ -1,0 +1,17 @@
+[gd_resource type="TileSet" format=3 uid="uid://bpc2r7jv6fx3v"]
+
+[ext_resource type="Texture2D" uid="uid://3e8q1g4glcm6" path="res://tileset/maze_atlas.png" id="1_msest"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nxgr1"]
+texture = ExtResource("1_msest")
+texture_region_size = Vector2i(8, 8)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, -4, 4, -4, 4, 4, -4, 4)
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[resource]
+tile_size = Vector2i(8, 8)
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_nxgr1")
